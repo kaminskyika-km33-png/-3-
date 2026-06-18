@@ -1,0 +1,1 @@
+python -m src.presentation.cli query --country "Sweden" --date 2024-11-17
